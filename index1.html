@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <style></style>
+
+</head>
+<body>
+
+  <!-- Scroll progress -->
+  <div id="progress"></div>
+
+  <!-- ─── Navigation ─────────────────────────────────────────── -->
+  <nav id="nav">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">Site<span>Pratice</span></a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#trabalhos">Trabalhos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a href="#contato" class="btn btn-primary">Falar conosco</a>
+    </div>
+  </nav>
+
+  <!-- ─── Hero ──────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="hero-eyebrow">Bem-vindo</span>
+        <h1 class="display">Esse é um <span class="gold">site para Portfólio!</span></h1>
+        <p class="body-lg" style="color: var(--muted);">
+          Esse site inteiro foi feito para praticar habilidades com programação em HTML/CSS/JS.
+        </p>
+        <div class="hero-actions">
+          <a href="#sobre" class="btn btn-primary">Explorar →</a>
+          <a href="#contato" class="btn btn-outline">Saiba mais</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-inner"><img src="PNG/guy1.png" alt="farm" style="max-width: 100%; max-height: 1000px; object-fit: fill;"></div>
+        <div class="hero-visual-label">
+          <!--<span class="caption">Imagem / Vídeo</span>
+          <br>
+          <span style="font-size:0.75rem; color: var(--muted); margin-top:0.5rem; display:block;">Substitua por seu conteúdo</span>-->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ─── Sobre ──────────────────────────────────────────────── -->
+  <section id="sobre" class="section">
+    <div class="container two-col">
+      <div class="two-col-visual">
+        <img src="PNG/thing.jpg" alt="Imagem.">
+      </div>
+      <div class="two-col-text">
+        <div class="section-label">
+          <span class="caption">Sobre</span>
+        </div>
+        <h2 class="heading-2">Minha <span class="gold">História</span></h2>
+        <p class="body-lg" style="color: var(--muted);">
+          Eu sou Pedro Vinicius Nascimento Arruda, um jovem de 19 anos (Atualmente, 21/06/2026).
+        </p>
+        <p class="body" style="color: var(--muted);">
+          Eu desejo melhorar minhas habilidades em programação, esse é o motivo da existencia desse site, pois ele uma tentativa de melhorar minhas habilidades.
+        <div class="stat-row">
+          <div class="stat-item">
+            <span class="stat-number">13+</span>
+            <span class="stat-desc">Projetos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">~~</span>
+            <span class="stat-desc">Clientes</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">01</span>
+            <span class="stat-desc">Ano</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ─── Serviços ───────────────────────────────────────────── -->
+  <section id="servicos" class="section">
+    <div class="container">
+      <div class="section-label">
+        <span class="caption">Serviços</span>
+      </div>
+      <h2 class="heading-2" style="margin-bottom: var(--gap);">O que eu ofereço?</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">$</div>
+          <h3 class="heading-3">Website</h3>
+          <p>Eu faço um site para você, você tras as imagens</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">$$</div>
+          <h3 class="heading-3">Website Maior</h3>
+          <p>Eu faço um site maior para você, eu posso até mesmo criar uma logo para você! (Negociavel)</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">✔</div>
+          <h3 class="heading-3">Logotipo</h3>
+          <p>Faço apenas uma logo para você, cobro barato.</p>
+        </div>
+      </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ─── Como Funciona ──────────────────────────────────────── -->
+  <section id="trabalhos" class="section">
+    <div class="container">
+      <div class="section-label">
+        <span class="caption">Processo</span>
+      </div>
+      <div class="two-col" style="gap: clamp(2rem, 6vw, 6rem);">
+        <div>
+          <h2 class="heading-2" style="margin-bottom: 1rem;">Como <span class="gold">funciona?</span></h2>
+          <p class="body" style="color: var(--muted);">
+            Aqui está o passo a passo.
+          </p>
+        </div>
+        <div>
+          <div class="feature-item">
+            <span class="feature-num">01</span>
+            <div class="feature-body">
+              <h3 class="heading-3">Eu recebo informações/Assets.</h3>
+              <p>Com o que foi dado, eu começo a construir o produto.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-num">02</span>
+            <div class="feature-body">
+              <h3 class="heading-3">Eu construo o produto</h3>
+              <p>Construo e finalizo seu produto.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-num">03</span>
+            <div class="feature-body">
+              <h3 class="heading-3">Pagamento</h3>
+              <p>Recebo o pagamento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ─── CTA ────────────────────────────────────────────────── -->
+  <section id="contato" class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <span class="caption gold">Pronto para começar?</span>
+        <h2 class="heading-2">Então vamos <span class="gold">trabalhar</span> juntos.</h2>
+        <p>Gostaria de um site? Posso ajudar.</p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+          <a href="##" class="btn btn-primary">Entrar em contato →</a>
+          <a href="#sobre" class="btn btn-outline">Saiba mais</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ─────────────────────────────────────────────── -->
+
+
+  <!-- ─── Scripts ────────────────────────────────────────────── -->
+  <script>
+    // Nav scroll style
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // Scroll progress bar
+    const bar = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+      bar.style.width = pct + '%';
+    }, { passive: true });
+  </script>
+</body>
+</html>
